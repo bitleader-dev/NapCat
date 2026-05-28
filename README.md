@@ -28,7 +28,7 @@
 | 항목 | 내용 |
 |---|---|
 | 운영체제 | Windows 10 (버전 1809 이상) / Windows 11 |
-| 설치 방식 | Microsoft Store 또는 설치 파일(MSIX) |
+| 설치 방식 | Microsoft Store |
 | 지원 언어 | 한국어 · English · 日本語 · 简体中文 · 繁體中文 |
 | 사용 비용 | 무료 |
 
